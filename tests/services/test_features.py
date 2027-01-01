@@ -285,8 +285,8 @@ async def test_stale_decision_gated_and_detected(tmp_graph, test_db, monkeypatch
             type=NodeType.DECISION,
             title="Old call",
             # Naive datetimes: aging math is calendar-day based by convention.
-            created_at=dt.datetime(2020, 1, 1),  # noqa: DTZ001
-            observed_at=dt.datetime(2020, 1, 1),  # noqa: DTZ001
+            created_at=dt.datetime(2020, 1, 1),
+            observed_at=dt.datetime(2020, 1, 1),
         )
     )
     async with test_db() as session:
