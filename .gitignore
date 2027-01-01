@@ -17,3 +17,5 @@ frontend/dist/
 .pytest_cache/
 .ruff_cache/
 tests/.pytest_cache/
+
+# Re-run security ignore-policy CI against the updated default branch.
